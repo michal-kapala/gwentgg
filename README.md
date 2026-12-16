@@ -22,10 +22,13 @@ A guide on how to get your token is available [here](https://gist.github.com/mic
 
 Your access token is valid for 1 hour. Gwent will automatically refresh it after 55min, so you can simply copy it and log in again.
 
+### Tutorial
+[![gwentgg tutorial](https://img.youtube.com/vi/t5-WqVn4b-g/0.jpg)](https://www.youtube.com/watch?v=t5-WqVn4b-g)
+
 ## Development
 
 ### Prerequisites
-[Go](https://go.dev/doc/install) runtime 1.21+ is required.
+[Go](https://go.dev/doc/install) runtime 1.25+ is required.
 
 Due to the current dependency of GORM's SQLite driver on [mattn/go-sqlite3](https://github.com/mattn/go-sqlite3) (see the related [issue](https://github.com/go-gorm/gorm/issues/7217)), you need to enable CGO (below), install [GCC](https://jmeubank.github.io/tdm-gcc/) compiler and add it to `PATH` before you can build.
 
